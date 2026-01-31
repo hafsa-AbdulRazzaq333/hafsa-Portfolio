@@ -1,0 +1,144 @@
+/* ===== Contact Layout ===== */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 70px;
+}
+
+/* ===== Common Box Styling (Form + Info) ===== */
+.contact-form,
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+
+  /* gradient border with radius */
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background: 
+    linear-gradient(#0f0f0f, #0f0f0f) padding-box,    /* andar ka background */
+    linear-gradient(90deg, #ff4d8d, #833cff) border-box; /* border gradient */
+
+  padding: 30px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease;
+}
+
+
+.contact-form:hover,
+.contact-info:hover {
+    transform: translateY(-6px);
+}
+
+/* ===== Form Styling ===== */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: #1b1b1b;
+    color: #fff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    background: #1c1c1c;
+    border: 1px solid #6c63ff;
+    box-shadow: 0 0 10px rgba(108, 99, 255, 0.8);
+}
+
+/* ===== Button Styling ===== */
+.btn-submit {
+    background: linear-gradient(90deg, #663dd8, #6c63ff, #6600ff);
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    opacity: 0.95;
+    transform: scale(1.03);
+}
+
+/* ===== Contact Info Box ===== */
+.contact-info h3 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px 18px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    transition: background 0.3s ease;
+}
+
+.info-item:hover {
+    background: rgba(156, 99, 255, 0.15);
+}
+
+.info-item i {
+    font-size: 22px;
+    color: #7422f8;
+    background: rgba(108, 99, 255, 0.15);
+    padding: 12px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.info-item:hover i {
+    background: linear-gradient(135deg, #3f3dff, #6c63ff);
+    color: #fff;
+}
+
+.info-item strong {
+    display: block;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.info-item p {
+    margin: 3px 0 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin: 50px 0;
+    }
+
+    .contact-form,
+    .contact-info {
+        max-width: 90%;
+    }
+}

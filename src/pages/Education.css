@@ -1,0 +1,72 @@
+
+/* Parent Section ko full screen aur flex center */
+.brief-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* ===== Briefing Box ===== */
+.briefing {
+    color: white;
+    padding: 25px 35px;
+    max-width: 700px;
+    margin: 0 auto 0;
+}
+
+.briefing p {
+  font-size: clamp(18px, 5vw, 36px); 
+  font-weight: bolder;
+  color: #e0e0e0;
+  font-style: oblique;
+  text-align: center;
+}
+
+/* ===== Buttons Row ===== */
+.btns {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+/* ===== Buttons Styling ===== */
+.edu-btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(90deg, #ff4d8d, #833cff);
+    box-shadow: 0 4px 15px rgba(131, 60, 255, 0.4);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.edu-btn:hover {
+    transform:  scale(1.05);
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap; /* responsive ke liye */
+  margin: 20px auto;
+  max-width: 1200px;
+  padding: 20px;
+}
+
+
+
+

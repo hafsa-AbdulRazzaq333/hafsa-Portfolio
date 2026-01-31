@@ -1,0 +1,10 @@
+.intern-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap; /* responsive ke liye */
+  margin: 20px auto;
+  max-width: 1200px;
+  padding: 20px;
+}

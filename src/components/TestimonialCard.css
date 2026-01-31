@@ -1,0 +1,131 @@
+/* ===== Testimonial Card ===== */
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.084);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 25px;
+    max-width: 360px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Quote icon (Unicode) */
+.quote-icon {
+    font-size: 32px;
+    color: #ff4d8d;
+    /* theme pink */
+    opacity: 0.8;
+    font-weight: bold;
+}
+
+/* Feedback text */
+.testimonial-feedback {
+    font-style: italic;
+    color: #f1f1f1;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* Footer section (image + name + role) */
+.testimonial-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.testimonial-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #833cff;
+    /* theme purple */
+    object-fit: cover;
+}
+
+.testimonial-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.testimonial-role {
+    font-size: 13px;
+    color: #b5b5b5;
+}
+
+/* ===== Responsive Media Queries ===== */
+
+/* Tablets (<= 768px) */
+@media (max-width: 768px) {
+    .section-title {
+        margin-bottom: 20px;
+    }
+
+    .testimonial-card {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .testimonial-feedback {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .testimonial-img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .testimonial-name {
+        font-size: 15px;
+    }
+
+    .testimonial-role {
+        font-size: 12px;
+    }
+}
+
+/* Mobile (<= 480px) */
+@media (max-width: 480px) {
+    .section-title {
+        margin-bottom: 20px;
+    }
+
+    .testimonial-card {
+        padding: 16px;
+        border-radius: 14px;
+        gap: 12px;
+    }
+
+    .quote-icon {
+        font-size: 26px;
+    }
+
+    .testimonial-feedback {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .testimonial-img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .testimonial-name {
+        font-size: 14px;
+    }
+
+    .testimonial-role {
+        font-size: 11px;
+    }
+}

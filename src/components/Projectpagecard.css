@@ -1,0 +1,227 @@
+.projcard {
+  display: flex;
+  position: relative;
+  width: 80%;
+  border-radius: 18px;
+  padding: 28px 30px 32px;
+  margin: 10px;
+  background: #1e1e2a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.projcard::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(131, 60, 255, 0.25), transparent 70%);
+  transform: scale(0);
+  transition: transform 0.6s ease, opacity 0.6s ease, background-position 0.6s ease;
+  z-index: 0;
+}
+
+.projcard:hover::before {
+  transform: scale(1.2);
+  opacity: 1;
+  background-position: top right;
+}
+
+.projcard:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.45);
+}
+
+.projcard * {
+  position: relative;
+  z-index: 1;
+}
+
+.img-cont{
+  width: 40%;
+}
+
+.projcard-img {
+  width: 300px;
+  height: 360px;
+  margin: 0 auto ;
+  overflow: hidden;
+  position: relative;
+  border-radius: 20px;
+  transition: all 0.45s cubic-bezier(.25, .8, .25, 1);
+}
+
+.projcard:hover .projcard-img {
+  transform: scale(1.05) ;
+}
+
+.projcard-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+/* ========== Content Container ========== */
+.content-container {
+
+  text-align: left;
+  width: 50%;
+  margin: 0 30px;
+  padding: 10px;
+}
+
+/* ---------- Title ---------- */
+.projcard-title {
+  font-size: 30px;
+  font-weight: bolder;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+/* ===== Languages & Tools Section ===== */
+.langs,
+.tools {
+  font-size: 1rem;
+  color: #d1d1dc;
+  margin: 8px 0;
+  line-height: 1.5;
+  letter-spacing: 0.4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Highlighted heading part */
+.langs strong,
+.tools strong {
+  color: #ff4d8d;
+  font-weight: 600;
+  min-width: 100px;  /* taake "Languages:" aur "Tools:" aligned ho jaye */
+  display: inline-block;
+}
+
+/* ---------- Links Container ---------- */
+.projcard-links {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+/* ---------- Primary Button ---------- */
+.btn {
+  padding: 10px 22px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #833cff, #ff4d8d);
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  box-shadow: 0px 3px 10px rgba(131, 60, 255, 0.3);
+  transition: all 0.35s ease;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(135deg, #ff4d8d, #833cff);
+  box-shadow: 0px 8px 20px rgba(255, 77, 141, 0.45);
+}
+
+/* ---------- Outline Button ---------- */
+.btn-outline {
+  padding: 10px 22px;
+  border-radius: 12px;
+  border: 1.8px solid #ff4d8d;
+  background: transparent;
+  color: #ff4d8d;
+
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  transition: all 0.35s ease;
+}
+
+.btn-outline:hover {
+  background: #ff4d8d;
+  color: #fff;
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 16px rgba(255, 77, 141, 0.35);
+}
+
+
+/* Tablet */
+@media (max-width: 992px) {
+  .projcard {
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .img-cont {
+    width: 100%;
+  }
+
+  .projcard-img {
+    max-height: 350px;
+  }
+
+  .content-container {
+    width: 100%;
+    margin: 20px 0;
+    padding: 15px;
+  }
+
+  .projcard-title {
+    font-size: 24px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .projcard {
+    margin-top: 50px;
+    width: 95%;
+    padding: 20px;
+  }
+
+  .projcard-img {
+    max-width: 250px;
+    max-height: 200px;
+  }
+
+  .projcard-title {
+    font-size: 20px;
+  }
+
+  .projcard-desc{
+    font-size: 0.7rem;
+  }
+
+  .langs,
+  .tools {
+    font-size: 0.7rem;
+  }
+
+  .btn,
+  .btn-outline {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+}

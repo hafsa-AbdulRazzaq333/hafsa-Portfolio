@@ -1,0 +1,57 @@
+.project-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+  /* margin-top: 20px; */
+  padding: 20px;
+}
+
+.proj-btn {
+  margin-bottom: 50px;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(90deg, #ee0979, #9c27b0); /* pink → purple */
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(238, 9, 121, 0.3);
+}
+
+.proj-btn:hover {
+  transform: translateY(-3px);
+  /* box-shadow: 0 10px 25px rgba(238, 9, 121, 0.45); */
+  background: linear-gradient(90deg, #9c27b0, #ee0979); /* hover gradient flip */
+}
+
+
+
+/* ✅ Large screens (desktop) */
+@media (min-width: 1025px) {
+  .project-container {
+    justify-content: space-between;
+  }
+}
+
+/* ✅ Tablet (768px – 1024px) */
+@media (max-width: 1024px) {
+  .project-container {
+    justify-content: center;
+    gap: 25px;
+  }
+}
+
+/* ✅ Mobile (480px – 767px) */
+@media (max-width: 767px) {
+  .project-container {
+    margin-top: 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}

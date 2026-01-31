@@ -1,0 +1,76 @@
+/* Certification Card */
+
+.cert-card {
+  flex: 1 1 300px;
+  max-width: 340px;
+  background: #141421; /* deep elegant dark background */
+  border-radius: 16px;
+  padding: 25px 22px;
+  color: #f1f1f1;
+  border: 1px solid rgba(255, 255, 255, 0.08); /* soft subtle border */
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+  cursor: pointer;
+}
+
+.cert-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.6);
+  border: 2px solid #fb419b; /* elegant purple-pink border on hover */
+}
+
+/* Title */
+.cert-title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 14px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* Info fields */
+.cert-platform,
+.cert-year,
+.cert-desc {
+  font-size: 15px;
+  margin: 6px 0;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+.cert-platform strong,
+.cert-year strong,
+.cert-desc strong {
+  color: #fa5a92; /* soft pink labels */
+  font-weight: 600;
+}
+
+/* Certificate Link */
+.cert-link {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #fa5a92;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.cert-link:hover {
+  background: #fb419b; /* deeper hover pink */
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cert-card {
+    max-width: 90%;
+    padding: 20px;
+  }
+  .cert-title {
+    font-size: 18px;
+  }
+}

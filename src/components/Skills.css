@@ -1,0 +1,62 @@
+/* Cards ka placeholder */
+.skill-cards {
+  display: flex;
+  flex-wrap: wrap;          /* agar jagah kam ho to neeche chale jayein */
+  justify-content: center;  /* cards center align ho jayein */
+  gap: 20px;                /* cards ke beech spacing */
+  margin: 40px auto;
+  margin-bottom: 50px;
+  margin-top: 30px;
+  max-width: 1200px;
+}
+
+/* Har card ke liye (Skillcard ka outer div) */
+.skill-cards .card {
+  background: #111;         
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;              
+  text-align: center;
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-cards:hover {
+  transform: translateY(-8px);
+}
+
+.skill-card h3 {
+  font-size: 1.2rem;
+  margin-top: 12px;
+  color: #ff66cc !important;
+}
+
+
+/* ✅ Mobile screens (max-width: 576px) */
+@media (max-width: 576px) {
+
+  .skill-cards{
+    display: flex;
+    flex-direction: row;
+  }
+
+  .skill-cards .card {
+    width: 130px;   /* normal se chhoti width */
+    height: 160px;
+    padding: 15px;  /* padding bhi thodi kam */
+  }
+
+  .skill-cards .card img {
+    width: 70px;    /* image chhoti */
+    height: 70px;
+  }
+
+  .skill-cards .card h3 {
+    font-size: 1rem;   /* text thoda chhota */
+  }
+
+  .skill-cards .card p {
+    font-size: 0.8rem;
+  }
+}

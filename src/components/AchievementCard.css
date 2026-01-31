@@ -1,0 +1,49 @@
+.achieve-card {
+  flex: 1 1 300px;
+  max-width: 340px;
+  background: #141421;
+  border-radius: 16px;
+  padding: 22px 20px;
+  color: #f1f1f1;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+  cursor: pointer;
+}
+
+.achieve-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 12px 26px rgba(0, 0, 0, 0.6);
+  border: 2px solid #fb419b;
+}
+
+.achieve-title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.achieve-year {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #fa5a92;
+}
+
+.achieve-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #e4e4e4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .achieve-card {
+    max-width: 90%;
+    padding: 18px;
+  }
+  .achieve-title {
+    font-size: 18px;
+  }
+}

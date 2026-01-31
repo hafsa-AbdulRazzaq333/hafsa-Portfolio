@@ -1,0 +1,58 @@
+.edu-cards {
+  flex: 1 1 300px;
+  max-width: 340px;
+  background: #141421; /* deep elegant dark background */
+  border-radius: 16px;
+  padding: 25px 22px;
+  color: #f1f1f1;
+  border: 1px solid rgba(255, 255, 255, 0.08); /* soft border */
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+  cursor: pointer;
+}
+
+.edu-cards:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.6);
+  border: 2px solid #fb419b; /* elegant purple border on hover */
+}
+
+.edu-type {
+  font-size: 30px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 14px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.edu-institute,
+.edu-city,
+.edu-degree,
+.edu-duration,
+.edu-description {
+  font-size: 15px;
+  margin: 6px 0;
+  line-height: 1.6;
+  color: white;
+}
+
+.edu-institute strong,
+.edu-city strong,
+.edu-degree strong,
+.edu-duration strong,
+.edu-description strong {
+  color: #fa5a92; /* soft pink for labels */
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .edu-cards {
+    max-width: 90%;
+    padding: 20px;
+  }
+  .edu-type {
+    font-size: 18px;
+  }
+}
