@@ -1,5 +1,5 @@
 import React from "react";
-import "./hero.css";
+import "./Hero.css";
 
 const Hero = () => {
   return (
@@ -19,8 +19,12 @@ const Hero = () => {
             responsive websites.
           </p>
           <div className="hero-buttons">
-            <a href="#about"><button className="btn-portfolio">View Portfolio</button></a>
-            <a href="#contact"><button className="btn-contact">Contact Me</button></a>
+            <a href="#about">
+              <button className="btn-portfolio">View Portfolio</button>
+            </a>
+            <a href="#contact">
+              <button className="btn-contact">Contact Me</button>
+            </a>
           </div>
           <p className="location">
             <span>Wazirabad, Pakistan</span>
