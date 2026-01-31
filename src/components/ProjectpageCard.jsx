@@ -1,5 +1,5 @@
 import React from "react";
-import "./ProjectpageCard.css";
+import "./Projectpagecard.css";
 
 const ProjectpageCard = ({ title, description, src, lang, tool, demoLink, githubLink }) => {
   return (
